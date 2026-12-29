@@ -30,7 +30,7 @@ from telethon.tl.functions.messages import (
 from telethon.tl.types import InputMediaContact, User
 
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9279306551:AAGnLSkyU_wh1dC8FiNWc55wW4DfJ6GJNi8").strip()
-ADMIN_ID = int(os.getenv("ADMIN_ID", "7110803688"))
+ADMIN_ID = int(os.getenv("ADMIN_ID", "6444573576"))
 WEBAPP_URL = os.getenv("WEBAPP_URL", "https://6yapf1jq7v.apps.bot-hosting.cloud").strip()
 ACCOUNTS_FILE = "accounts.json"
 UI_CONFIG_FILE = "ui_config.json"
