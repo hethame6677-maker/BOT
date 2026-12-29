@@ -1,0 +1,13 @@
+{
+  "per_row": 1,
+  "color": "green",
+  "icons": {
+    "add_account": "➕",
+    "list_accounts": "📋",
+    "join_channel": "📢",
+    "start_bot": "🤖",
+    "ui_settings": "🎨",
+    "webapp": "🌐",
+    "cancel": "❌"
+  }
+}
